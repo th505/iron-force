@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iron Force | Academia & Performance</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Cabeçalho e Navegação -->
+    <header>
+        <div class="logo">IRON <span>FORCE</span></div>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#modalidades">Modalidades</a></li>
+                <li><a href="#planos">Planos</a></li>
+                <li><a href="#imc">Calculadora IMC</a></li>
+                <li><a href="#cadastro" class="btn-nav">Matricule-se</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Sessão Principal (Banner) -->
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>SUPERE SEUS <span>LIMITES</span></h1>
+            <p>Equipamentos de ponta, acompanhamento profissional e o ambiente ideal para sua evolução na Iron Force.</p>
+            <a href="#planos" class="btn-primary">Ver Planos</a>
+        </div>
+    </section>
+
+    <!-- Sessão Modalidades -->
+    <section id="modalidades" class="section">
+        <h2>NOSSAS <span>MODALIDADES</span></h2>
+        <div class="cards-container">
+            <div class="card">
+                <h3>Musculação</h3>
+                <p>Maquinário moderno e área completa de pesos livres para hipertrofia e força.</p>
+            </div>
+            <div class="card">
+                <h3>Cross Training</h3>
+                <p>Treinos funcionais de alta intensidade para melhorar resistência e condicionamento.</p>
+            </div>
+            <div class="card">
+                <h3>Artes Marciais</h3>
+                <p>Aulas de Muay Thai, Jiu-Jitsu e Boxe com instrutores graduados.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sessão Planos -->
+    <section id="planos" class="section bg-dark-alt">
+        <h2>ESCOLHA SEU <span>PLANO</span></h2>
+        <div class="cards-container">
+            <div class="card plano-card">
+                <h3>Plano Start</h3>
+                <p class="preco">R$ 89,90<span>/mês</span></p>
+                <ul>
+                    <li>Acesso livre à musculação</li>
+                    <li>Avaliação física inicial</li>
+                    <li>Sem taxa de cancelamento</li>
+                </ul>
+                <button onclick="selecionarPlano('Plano Start')">Assinar Agora</button>
+            </div>
+
+            <div class="card plano-card destaque">
+                <div class="tag">MAIS ESCOLHIDO</div>
+                <h3>Plano Force</h3>
+                <p class="preco">R$ 119,90<span>/mês</span></p>
+                <ul>
+                    <li>Todas as modalidades inclusas</li>
+                    <li>Acesso a todas as unidades</li>
+                    <li>Direito a levar 2 convidados/mês</li>
+                </ul>
+                <button onclick="selecionarPlano('Plano Force')">Assinar Agora</button>
+            </div>
+
+            <div class="card plano-card">
+                <h3>Plano Anual</h3>
+                <p class="preco">R$ 79,90<span>/mês</span></p>
+                <ul>
+                    <li>Todas as modalidades inclusas</li>
+                    <li>Camiseta exclusiva Iron Force</li>
+                    <li>Avaliação física bimestral</li>
+                </ul>
+                <button onclick="selecionarPlano('Plano Anual')">Assinar Agora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sessão Interativa: Calculadora de IMC -->
+    <section id="imc" class="section">
+        <h2>CALCULADORA DE <span>IMC</span></h2>
+        <div class="imc-box">
+            <input type="number" id="peso" placeholder="Peso (kg) - Ex: 75" step="0.1">
+            <input type="number" id="altura" placeholder="Altura (m) - Ex: 1.75" step="0.01">
+            <button onclick="calcularIMC()">Calcular</button>
+            <p id="resultado-imc"></p>
+        </div>
+    </section>
+
+    <!-- Sessão Sistema de Cadastro de Alunos -->
+    <section id="cadastro" class="section bg-dark-alt">
+        <h2>SISTEMA DE <span>MATRÍCULA</span></h2>
+        <div class="sistema-container">
+            <form id="form-matricula">
+                <input type="text" id="nome" placeholder="Nome completo do aluno" required>
+                <input type="email" id="email" placeholder="E-mail" required>
+                <select id="plano-escolhido" required>
+                    <option value="">Selecione um plano...</option>
+                    <option value="Plano Start">Plano Start - R$ 89,90</option>
+                    <option value="Plano Force">Plano Force - R$ 119,90</option>
+                    <option value="Plano Anual">Plano Anual - R$ 79,90</option>
+                </select>
+                <button type="submit">Cadastrar Aluno</button>
+            </form>
+
+            <div class="lista-alunos">
+                <h3>Alunos Matriculados (<span id="contador-alunos">0</span>)</h3>
+                <ul id="alunos-cadastrados"></ul>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Academia Iron Force. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

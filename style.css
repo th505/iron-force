@@ -1,0 +1,306 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: #090b10;
+    color: #f0f4f8;
+}
+
+span {
+    color: #0077ff;
+}
+
+/* Cabeçalho */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 8%;
+    background-color: #050608;
+    border-bottom: 2px solid #0077ff;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 900;
+    letter-spacing: 2px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+    align-items: center;
+}
+
+nav a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #0077ff;
+}
+
+.btn-nav {
+    background-color: #0077ff;
+    padding: 8px 18px;
+    border-radius: 5px;
+}
+
+.btn-nav:hover {
+    background-color: #0056b3;
+    color: #fff;
+}
+
+/* Banner Principal */
+.hero {
+    height: 85vh;
+    background: linear-gradient(rgba(5, 6, 8, 0.8), rgba(0, 35, 80, 0.7)), 
+                url('https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1400&q=80') center/cover;
+    display: flex;
+    align-items: center;
+    padding: 0 8%;
+}
+
+.hero-content {
+    max-width: 600px;
+}
+
+.hero h1 {
+    font-size: 3.5rem;
+    line-height: 1.1;
+    margin-bottom: 20px;
+}
+
+.hero p {
+    font-size: 1.1rem;
+    color: #cbd5e1;
+    margin-bottom: 30px;
+}
+
+.btn-primary {
+    display: inline-block;
+    background-color: #0077ff;
+    color: #fff;
+    padding: 14px 32px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 5px;
+    transition: 0.3s;
+}
+
+.btn-primary:hover {
+    background-color: #0056b3;
+    transform: scale(1.03);
+}
+
+/* Sessões Gerais */
+.section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.bg-dark-alt {
+    background-color: #0e121a;
+}
+
+.section h2 {
+    font-size: 2.3rem;
+    margin-bottom: 50px;
+}
+
+/* Cards */
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #131822;
+    border: 1px solid #1e293b;
+    padding: 30px;
+    border-radius: 10px;
+    width: 300px;
+    transition: 0.3s;
+}
+
+.card:hover {
+    border-color: #0077ff;
+    transform: translateY(-5px);
+}
+
+.card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 15px;
+    color: #0077ff;
+}
+
+/* Planos */
+.plano-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.destaque {
+    border: 2px solid #0077ff;
+    box-shadow: 0 0 20px rgba(0, 119, 255, 0.2);
+}
+
+.tag {
+    position: absolute;
+    top: -12px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: #0077ff;
+    font-size: 0.75rem;
+    font-weight: bold;
+    padding: 4px 12px;
+    border-radius: 20px;
+}
+
+.preco {
+    font-size: 2.2rem;
+    font-weight: bold;
+    margin: 15px 0;
+}
+
+.preco span {
+    font-size: 1rem;
+    color: #94a3b8;
+}
+
+.plano-card ul {
+    list-style: none;
+    margin-bottom: 25px;
+    text-align: left;
+}
+
+.plano-card li {
+    padding: 8px 0;
+    border-bottom: 1px solid #1e293b;
+    color: #cbd5e1;
+}
+
+button {
+    background-color: #0077ff;
+    color: #fff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Calculadora IMC */
+.imc-box {
+    max-width: 400px;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #131822;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 5px;
+    border: 1px solid #334155;
+    background-color: #090b10;
+    color: #fff;
+    font-size: 1rem;
+}
+
+input:focus, select:focus {
+    outline: none;
+    border-color: #0077ff;
+}
+
+#resultado-imc {
+    font-weight: bold;
+    color: #0077ff;
+    margin-top: 10px;
+}
+
+/* Sistema de Cadastro */
+.sistema-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    flex-wrap: wrap;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+#form-matricula, .lista-alunos {
+    background-color: #131822;
+    padding: 30px;
+    border-radius: 10px;
+    border: 1px solid #1e293b;
+    width: 400px;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.lista-alunos {
+    text-align: left;
+}
+
+#alunos-cadastrados {
+    list-style: none;
+    max-height: 220px;
+    overflow-y: auto;
+}
+
+#alunos-cadastrados li {
+    background-color: #090b10;
+    padding: 10px;
+    border-left: 4px solid #0077ff;
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.9rem;
+}
+
+.btn-remover {
+    background-color: #dc2626;
+    padding: 4px 8px;
+    font-size: 0.8rem;
+}
+
+.btn-remover:hover {
+    background-color: #991b1b;
+}
+
+/* Rodapé */
+footer {
+    background-color: #050608;
+    text-align: center;
+    padding: 25px;
+    border-top: 1px solid #1e293b;
+    color: #64748b;
+}
